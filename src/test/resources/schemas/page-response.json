@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "applicantName": { "type": "string" },
+          "requestedAmount": { "type": "number" },
+          "status": { "type": "string" },
+          "createdAt": { "type": "string" }
+        }
+      }
+    },
+    "totalPages": { "type": "integer" },
+    "totalElements": { "type": "integer" },
+    "number": { "type": "integer" },
+    "size": { "type": "integer" },
+    "numberOfElements": { "type": "integer" },
+    "first": { "type": "boolean" },
+    "last": { "type": "boolean" },
+    "empty": { "type": "boolean" }
+  },
+  "required": ["content", "totalPages", "totalElements", "number", "size"]
+}

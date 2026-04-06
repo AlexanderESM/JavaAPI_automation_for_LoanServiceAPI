@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "applicantName": { "type": "string" },
+    "age": { "type": "integer" },
+    "monthlyIncome": { "type": "number" },
+    "requestedAmount": { "type": "number" },
+    "termMonths": { "type": "integer" },
+    "employmentStatus": { "type": "string" },
+    "creditHistoryStatus": { "type": "string" },
+    "status": { "type": "string" },
+    "createdAt": { "type": "string" },
+    "updatedAt": { "type": "string" },
+    "createdBy": { "type": "string" },
+    "issuedBy": { "type": ["string", "null"] },
+    "issuedAt": { "type": ["string", "null"] }
+  },
+  "required": ["id", "applicantName", "status", "createdAt"]
+}
